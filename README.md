@@ -15,7 +15,8 @@ In this project we used publicly available fMRI data from Neurosynth, based on 1
 
 - **Home_assignment.ipynb**: The Jupyter notebook with all the code, explanations and both figures.
 - **anatomical.nii**: The anatomical MRI scan of the brain.
-- **sleep_uniformity-test_z_FDR_0.01.nii**: The functional map for "sleep", uniformity test based on fMRI studies. 
+- **sleep_uniformity-test_z_FDR_0.01.nii**: The functional map for "sleep", uniformity test based on fMRI studies.
+- **Pull-request.png**: screenshot of the pull request I made for another student.
 
 ## List of Python packages used 
 
